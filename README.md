@@ -14,14 +14,5 @@ mlops-diabetes/
 ├── prediction.py
 ├── requirements.txt
 └── Dockerfile
-└── venvmlops-diabetes/
-│
-├── app/
-│   └── main.py
-├── data/
-├── model/
-│   └── model.pkl
-├── train.py
-├── prediction.py
-├── requirements.txt
-└── Dockerfile
+└── venv
+└──.gitignore
